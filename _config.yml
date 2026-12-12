@@ -1,0 +1,31 @@
+# Configuración general del sitio
+title: "Tomás Ramírez Hermosilla · Abogado"
+description: "Abogado, Magíster y Académico de la Universidad de Chile, con más de 20 años de experiencia en materias penales y civiles."
+url: "https://www.tomasramirez.cl"
+baseurl: ""
+lang: es-CL
+timezone: America/Santiago
+
+# Datos de contacto (aparecen en el pie de página)
+email: "contacto@tomasramirez.cl"
+telefono: "+56 9 5096 0257"
+ciudad: ""   # opcional: ciudad u oficina
+whatsapp: "56950960257"   # número sin + ni espacios, para el botón de WhatsApp
+linkedin: "https://www.linkedin.com/in/tom%C3%A1s-ram%C3%ADrez-hermosilla-53ab7060/"          # pegar enlace a su perfil de LinkedIn
+perfil_academico: "https://portafolio-academico.uchile.cl/perfil/65190-Tomas-Felipe-Ramirez-Hermosilla"  # pegar enlace a su perfil en la Facultad de Derecho
+# Suscripción por correo: pegar aquí la dirección del formulario del servicio elegido
+suscripcion_url: ""
+
+permalink: /:categories/:year/:month/:title/
+plugins:
+  - jekyll-feed
+exclude:
+  - GUIA.md
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

@@ -1,0 +1,33 @@
+---
+layout: default
+title: Derecho civil
+---
+<section class="area-head">
+  <div class="wrap narrow">
+    <p class="kicker">Área de práctica</p>
+    <h1>Derecho civil</h1>
+    <p class="lead">Asesoría y litigación en materia de contratos y cumplimiento de obligaciones, juicios de indemnización de perjuicios, herencias y particiones, y responsabilidad del Estado.</p>
+  </div>
+</section>
+<section class="wrap narrow section materias">
+  <h2>Materias</h2>
+  <ul>
+    <li>Contratos y cumplimiento de obligaciones</li>
+    <li>Juicios de indemnización de perjuicios</li>
+    <li>Herencias y particiones</li>
+    <li>Responsabilidad del Estado</li>
+  </ul>
+</section>
+<section class="wrap narrow section faq">
+  <h2>Preguntas frecuentes</h2>
+  {% for q in site.data.preguntas.civil %}
+  <details>
+    <summary>{{ q.pregunta }}</summary>
+    <p>{{ q.respuesta }}</p>
+  </details>
+  {% endfor %}
+</section>
+<section class="wrap narrow section">
+  <h2>Comentarios semanales</h2>
+  {% include lista-entradas.html entradas=site.categories.civil %}
+</section>

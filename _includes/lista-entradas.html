@@ -1,0 +1,12 @@
+{% assign lim = include.limit | default: 200 %}
+<ul class="post-list">
+{% for post in include.entradas limit: lim %}
+  <li>
+    <span class="post-meta">{{ post.date | date: "%d-%m-%Y" }}{% if include.mostrar_area %} · {% if post.categories contains 'penal' %}Penal{% else %}Civil{% endif %}{% endif %}</span>
+    <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <p>{{ post.excerpt | strip_html | truncate: 200 }}</p>
+  </li>
+{% else %}
+  <li><p>Aún no hay comentarios publicados.</p></li>
+{% endfor %}
+</ul>

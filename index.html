@@ -1,0 +1,76 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <img class="foto" src="{{ '/assets/img/foto.jpg' | relative_url }}" alt="Fotografía de Tomás Ramírez Hermosilla">
+    <div>
+      <p class="kicker">Abogado · Derecho penal y derecho civil</p>
+      <h1>Tomás Ramírez Hermosilla</h1>
+      <p class="lead">Abogado, Magíster y Académico de la Universidad de Chile, con más de 20 años de experiencia en materias penales y civiles.</p>
+      <button class="btn abrir-consulta" type="button">Agendar una consulta</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="perfil">
+  <h2>Perfil profesional</h2>
+  <div class="cv">
+    <div>
+      <h3>Formación</h3>
+      <ul>
+        <li><strong>Abogado</strong>, Universidad de Chile</li>
+        <li><strong>Magíster en Derecho</strong>, Universidad de Chile</li>
+        <li><strong>Diplomado en Derecho Penal Económico</strong>, Universidad de Talca</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Experiencia</h3>
+      <ul>
+        <li><strong>Exabogado asesor</strong>, Fiscalía Regional Metropolitana Centro Norte</li>
+        <li><strong>Exabogado asesor</strong>, Fiscalía Nacional</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Otros</h3>
+      <ul>
+        <li><strong>Académico</strong>, Facultad de Derecho de la Universidad de Chile (<a href="{% if site.perfil_academico != "" %}{{ site.perfil_academico }}{% else %}#{% endif %}" target="_blank" rel="noopener">ver perfil</a>)</li>
+        <li><strong>Miembro</strong> del Colegio de Abogados</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="areas-bg">
+  <div class="wrap section">
+    <h2>Áreas de práctica</h2>
+    <div class="areas">
+      <a class="area" href="{{ '/penal/' | relative_url }}">
+        <h3>Derecho penal</h3>
+        <ul>
+          <li>Litigación de alta complejidad</li>
+          <li>Defensa y representación penal</li>
+          <li>Delitos económicos, estafas, apropiación indebida</li>
+          <li>Delitos contra la vida y la integridad física</li>
+        </ul>
+        <span class="more">Ver área y comentarios →</span>
+      </a>
+      <a class="area" href="{{ '/civil/' | relative_url }}">
+        <h3>Derecho civil</h3>
+        <ul>
+          <li>Contratos y cumplimiento de obligaciones</li>
+          <li>Juicios de indemnización de perjuicios</li>
+          <li>Herencias y particiones</li>
+          <li>Responsabilidad del Estado</li>
+        </ul>
+        <span class="more">Ver área y comentarios →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>Comentarios recientes</h2>
+  {% include lista-entradas.html entradas=site.posts limit=6 mostrar_area=true %}
+</section>
+

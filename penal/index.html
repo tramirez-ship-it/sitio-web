@@ -1,0 +1,37 @@
+---
+layout: default
+title: Derecho penal
+---
+<section class="area-head">
+  <div class="wrap narrow">
+    <p class="kicker">Área de práctica</p>
+    <h1>Derecho penal</h1>
+    <p class="lead">Defensa y representación en causas penales, con especial dedicación a la litigación de alta complejidad, los delitos económicos (estafas y apropiación indebida, entre otros) y los delitos contra la vida y la integridad física. Una práctica que se apoya en la experiencia como abogado asesor de la Fiscalía Regional Metropolitana Centro Norte y de la Fiscalía Nacional.</p>
+  </div>
+</section>
+<section class="wrap narrow section materias">
+  <h2>Materias</h2>
+  <ul>
+    <li>Litigación de alta complejidad</li>
+    <li>Defensa y representación penal</li>
+    <li>Delitos económicos, estafas, apropiación indebida</li>
+    <li>Delitos contra la vida y la integridad física</li>
+    <li>Delitos informáticos</li>
+    <li>Delitos contra la libertad (secuestro, sustracción de menores)</li>
+    <li>Afectación a la vida privada</li>
+    <li>Manejo bajo la influencia del alcohol o en estado de ebriedad</li>
+  </ul>
+</section>
+<section class="wrap narrow section faq">
+  <h2>Preguntas frecuentes</h2>
+  {% for q in site.data.preguntas.penal %}
+  <details>
+    <summary>{{ q.pregunta }}</summary>
+    <p>{{ q.respuesta }}</p>
+  </details>
+  {% endfor %}
+</section>
+<section class="wrap narrow section">
+  <h2>Comentarios semanales</h2>
+  {% include lista-entradas.html entradas=site.categories.penal %}
+</section>
