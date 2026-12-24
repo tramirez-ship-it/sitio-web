@@ -29,6 +29,13 @@ nav a:hover{color:#fff;text-decoration:underline}
 .area{display:block;background:#fff;border:1px solid var(--linea);border-top:4px solid var(--azul);padding:28px;text-decoration:none;color:var(--texto);border-radius:4px;transition:box-shadow .2s}
 .area:hover{box-shadow:0 8px 28px rgba(0,0,0,.08)}
 .area h3{margin-top:0;font-size:1.35rem}
+.area-comentarios{display:flex;flex-direction:column}
+.area-comentarios:hover{box-shadow:none}
+.area-comentarios h3{margin-bottom:0}
+.area-comentarios .post-list{margin-bottom:20px}
+.area-comentarios .post-title{display:block;font-size:1.05rem;line-height:1.45;text-align:left}
+.area-comentarios .more{margin-top:auto;text-decoration:none}
+.area-comentarios .more:hover{text-decoration:underline}
 .more{color:var(--oro);font-weight:600;font-size:.95rem}
 .post-list{list-style:none;padding:0;margin:0}
 .post-list li{padding:18px 0;border-bottom:1px solid var(--linea)}
