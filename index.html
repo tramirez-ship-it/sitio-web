@@ -71,6 +71,17 @@ layout: default
 
 <section class="wrap section">
   <h2>Comentarios recientes</h2>
-  {% include lista-entradas.html entradas=site.posts limit=6 mostrar_area=true %}
+  <div class="areas">
+    <div class="area area-comentarios">
+      <h3>Derecho penal</h3>
+      {% include lista-entradas.html entradas=site.categories.penal limit=3 %}
+      <a class="more" href="{{ '/penal/' | relative_url }}">Ver todos los comentarios penales →</a>
+    </div>
+    <div class="area area-comentarios">
+      <h3>Derecho civil</h3>
+      {% include lista-entradas.html entradas=site.categories.civil limit=3 %}
+      <a class="more" href="{{ '/civil/' | relative_url }}">Ver todos los comentarios civiles →</a>
+    </div>
+  </div>
 </section>
 
